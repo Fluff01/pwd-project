@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="APOLLO CLOTHING CO. — Classical Luxury Streetwear & Elevated Essentials. Light Guides Those Who Seek More.">
+  <title>APOLLO CLOTHING CO. — Classical Luxury Essentials</title>
+
+  <!-- Inline SVG Brand Favicon (8-Pointed Starburst on Deep Obsidian) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23121110'/%3E%3Cpath d='M32 6L34.7 26.6L47.6 16.4L37.4 29.3L58 32L37.4 34.7L47.6 47.6L34.7 37.4L32 58L29.3 37.4L16.4 47.6L26.6 34.7L6 32L26.6 29.3L16.4 16.4L29.3 26.6Z' fill='%23B39362'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Cinzel, Cormorant Garamond, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 Official CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Custom Luxury Overrides (Loaded Strictly After Bootstrap) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="visually-hidden-focusable apollo-skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================================
+       4.1 STICKY MINIMALIST HEADER (Bootstrap Navbar + Mobile Offcanvas)
+  ========================================================================== -->
+  <header id="siteHeader" class="site-header fixed-top">
+    <nav class="navbar navbar-expand-lg w-100 py-0" aria-label="Primary Navigation">
+      <div class="container-fluid px-3 px-md-4 px-xl-5">
+        <div class="header-grid w-100">
+          <!-- Left Column: Desktop Links / Mobile Offcanvas Trigger -->
+          <div class="header-col-left d-flex align-items-center">
+            <button
+              class="apollo-icon-btn d-lg-none"
+              type="button"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#mobileMenuOffcanvas"
+              aria-controls="mobileMenuOffcanvas"
+              aria-label="Open navigation menu"
+            >
+              <svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                <line x1="0" y1="1" x2="22" y2="1" />
+                <line x1="0" y1="7" x2="17" y2="7" />
+                <line x1="0" y1="13" x2="22" y2="13" />
+              </svg>
+            </button>
+
+            <ul class="navbar-nav d-none d-lg-flex flex-row align-items-center gap-3 gap-xl-4">
+              <li class="nav-item">
+                <a class="nav-link apollo-nav-link" href="#collection">Collection</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link apollo-nav-link" href="#craftsmanship">Craftsmanship</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link apollo-nav-link" href="#fit-guide">Fit Guide</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link apollo-nav-link" href="#the-maison">The Maison</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Center Column: APOLLO Wordmark + 8-Pointed Starburst SVG -->
+          <div class="header-col-center d-flex justify-content-center">
+            <a class="brand-crest text-decoration-none" href="#top" aria-label="APOLLO CLOTHING CO. — Return to top">
+              <span class="brand-wordmark">APOLLO</span>
+              <svg class="apollo-star brand-crest-star" viewBox="0 0 32 32" width="14" height="14" aria-hidden="true">
+                <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Right Column: Search, Size Guide, Bag (0) -->
+          <div class="header-col-right d-flex align-items-center justify-content-end gap-3 gap-lg-4">
+            <button
+              type="button"
+              class="apollo-icon-btn"
+              data-bs-toggle="modal"
+              data-bs-target="#searchModal"
+              aria-label="Search collection"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5" />
+                <line x1="16.65" y1="16.65" x2="21.5" y2="21.5" />
+              </svg>
+              <span class="d-none d-xl-inline ms-2 apollo-nav-utility-text">Search</span>
+            </button>
+
+            <button
+              type="button"
+              class="apollo-icon-btn d-none d-md-inline-flex"
+              data-bs-toggle="modal"
+              data-bs-target="#sizeGuideModal"
+              aria-label="Open size guide"
+            >
+              <span class="apollo-nav-utility-text">Size Guide</span>
+            </button>
+
+            <button
+              type="button"
+              class="apollo-icon-btn apollo-bag-trigger"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#cartOffcanvas"
+              aria-controls="cartOffcanvas"
+              aria-label="Open shopping bag"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                <path d="M5 8h14l-1.2 12.5H6.2L5 8z" />
+                <path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2" />
+              </svg>
+              <span class="ms-1 ms-sm-2 apollo-nav-utility-text">
+                <span class="d-none d-sm-inline">Bag </span>(<span id="bagCount" aria-live="polite">0</span>)
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Left Navigation Offcanvas (Bootstrap 5.3 Offcanvas) -->
+  <div
+    class="offcanvas offcanvas-start apollo-offcanvas apollo-offcanvas-dark"
+    tabindex="-1"
+    id="mobileMenuOffcanvas"
+    aria-labelledby="mobileMenuLabel"
+  >
+    <div class="offcanvas-header px-4 py-4 border-bottom-dark">
+      <div id="mobileMenuLabel" class="d-flex flex-column">
+        <span class="font-display tracking-widest fs-5 text-ivory">APOLLO</span>
+        <span class="small-caps text-gold mt-1">Clothing Co.</span>
+      </div>
+      <button type="button" class="apollo-close-btn apollo-close-light" data-bs-dismiss="offcanvas" aria-label="Close navigation menu">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+          <line x1="1" y1="1" x2="17" y2="17" />
+          <line x1="17" y1="1" x2="1" y2="17" />
+        </svg>
+      </button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between px-4 py-5">
+      <ul class="list-unstyled d-flex flex-column gap-4 mb-0">
+        <li>
+          <a class="mobile-nav-link" href="#collection">The Collection</a>
+        </li>
+        <li>
+          <a class="mobile-nav-link" href="#craftsmanship">Craftsmanship</a>
+        </li>
+        <li>
+          <a class="mobile-nav-link" href="#fit-guide">Oversized Fit Guide</a>
+        </li>
+        <li>
+          <a class="mobile-nav-link" href="#the-maison">The Maison</a>
+        </li>
+        <li>
+          <a class="mobile-nav-link" href="#lookbook">Editorial Lookbook</a>
+        </li>
+      </ul>
+
+      <div class="pt-4 border-top-dark">
+        <div class="d-flex flex-column gap-3 mb-4">
+          <button type="button" class="btn-apollo-text text-start text-ivory" data-open-modal="#sizeGuideModal">
+            Size Guide &amp; Measurements
+          </button>
+          <button type="button" class="btn-apollo-text text-start text-ivory" data-open-modal="#searchModal">
+            Search Archive
+          </button>
+        </div>
+        <p class="font-editorial fst-italic text-muted-dark mb-0">
+          “Light Guides Those Who Seek More.”
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MAIN CONTENT
+  ========================================================================== -->
+  <main id="main-content">
+
+    <!-- =======================================================================
+         4.2 FULL-SCREEN EDITORIAL HERO (100vh, Deep Obsidian)
+    ======================================================================== -->
+    <section id="hero" class="hero-section">
+      <div class="hero-media-layer" aria-hidden="true">
+        <img
+          src="images/model cowo baju hitam.jpg"
+          alt=""
+          class="hero-editorial-img"
+          fetchpriority="high"
+        >
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container-xxl px-3 px-md-4 px-xl-5 h-100 position-relative">
+        <div class="row h-100 align-items-end align-items-lg-center pb-5 pb-lg-0">
+          <div class="col-12 col-md-9 col-lg-7 col-xl-6 hero-copy-block">
+            <p class="hero-eyebrow mb-3 mb-md-4">COLLECTION 01 — CLASSICAL ESSENTIALS</p>
+
+            <div class="hero-title-lockup mb-4">
+              <h1 class="hero-wordmark mb-0">APOLLO</h1>
+              <div class="hero-star-rule mt-3" aria-hidden="true">
+                <span class="star-hairline"></span>
+                <svg class="apollo-star text-gold" viewBox="0 0 32 32" width="22" height="22">
+                  <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+                </svg>
+                <span class="star-hairline"></span>
+              </div>
+            </div>
+
+            <p class="hero-tagline font-editorial fst-italic mb-4 mb-md-5">
+              “Light Guides Those Who Seek More.”
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-4">
+              <a href="#collection" class="btn-apollo-outline-light">
+                DISCOVER THE COLLECTION
+              </a>
+              <a href="#the-maison" class="btn-apollo-underline-light">
+                THE MAISON
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle Editorial Footer Coordinates inside Hero -->
+        <div class="hero-bottom-meta d-none d-lg-flex justify-content-between align-items-end">
+          <span class="small-caps text-muted-dark">GOD OF LIGHT, MUSIC AND TRUTH</span>
+          <a href="#manifesto" class="hero-scroll-cue text-decoration-none" aria-label="Scroll to manifesto">
+            <span class="small-caps">SCROLL</span>
+            <span class="scroll-hairline" aria-hidden="true"></span>
+          </a>
+          <span class="small-caps text-muted-dark">HEAVYWEIGHT 240GSM COTTON</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4.3 MANIFESTO STRIP (Warm Alabaster, 1px Hairlines)
+    ======================================================================== -->
+    <section id="manifesto" class="manifesto-strip" aria-label="Brand Manifesto">
+      <div class="container-xxl px-3 px-md-4 px-xl-5">
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-3 text-center">
+          <svg class="apollo-star text-gold flex-shrink-0" viewBox="0 0 32 32" width="14" height="14" aria-hidden="true">
+            <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+          </svg>
+          <p class="manifesto-quote font-editorial fst-italic mb-0">
+            “God of Light, Music and Truth — Crafted as Modern Relics.”
+          </p>
+          <svg class="apollo-star text-gold flex-shrink-0 d-none d-md-inline-block" viewBox="0 0 32 32" width="14" height="14" aria-hidden="true">
+            <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4.4 THE COLLECTION — PRODUCT CATALOG (Bootstrap Grid + Filters)
+    ======================================================================== -->
+    <section id="collection" class="section-alabaster section-py">
+      <div class="container-xxl px-3 px-md-4 px-xl-5">
+        <!-- Section Header -->
+        <div class="row align-items-end justify-content-between mb-4 mb-lg-5 gy-4">
+          <div class="col-12 col-lg-6">
+            <p class="section-eyebrow mb-2">COLLECTION 01</p>
+            <h2 class="section-heading mb-0">THE COLLECTION</h2>
+          </div>
+          <div class="col-12 col-lg-6 text-lg-end">
+            <p class="section-lead mb-0 ms-lg-auto">
+              Architectural silhouettes cut from dense heavyweight cotton, rendered in quiet stone tones and classical sculpture prints.
+            </p>
+          </div>
+        </div>
+
+        <!-- Minimalist Underlined Filter Bar -->
+        <div class="filter-bar d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4 pb-3 mb-5">
+          <!-- Category Filters -->
+          <div class="d-flex flex-wrap align-items-center gap-4" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-tab active" data-category="all" aria-pressed="true">
+              All
+            </button>
+            <button type="button" class="filter-tab" data-category="Oversized Tees" aria-pressed="false">
+              Oversized Tees
+            </button>
+            <button type="button" class="filter-tab" data-category="Outerwear & Essentials" aria-pressed="false">
+              Outerwear &amp; Essentials
+            </button>
+          </div>
+
+          <!-- Color Filters & Live Count -->
+          <div class="d-flex flex-wrap align-items-center justify-content-between justify-content-lg-end gap-3 gap-md-4">
+            <div class="d-flex flex-wrap align-items-center gap-2 gap-md-3" role="group" aria-label="Filter by colorway">
+              <span class="filter-meta-label">Color</span>
+              <button type="button" class="color-filter-btn active" data-color="all" aria-pressed="true">
+                All
+              </button>
+              <button type="button" class="color-filter-btn" data-color="Cream" aria-pressed="false" title="Cream">
+                <span class="swatch-dot swatch-cream" aria-hidden="true"></span>
+                <span>Cream</span>
+              </button>
+              <button type="button" class="color-filter-btn" data-color="Charcoal" aria-pressed="false" title="Charcoal">
+                <span class="swatch-dot swatch-charcoal" aria-hidden="true"></span>
+                <span>Charcoal</span>
+              </button>
+              <button type="button" class="color-filter-btn" data-color="Black" aria-pressed="false" title="Black">
+                <span class="swatch-dot swatch-black" aria-hidden="true"></span>
+                <span>Black</span>
+              </button>
+            </div>
+
+            <span id="catalogCount" class="catalog-count" aria-live="polite">6 Pieces</span>
+          </div>
+        </div>
+
+        <!-- Product Grid Container (Populated Dynamically via js/script.js) -->
+        <div id="productGrid" class="row g-4 g-xl-5">
+          <!-- Cards rendered by script.js -->
+        </div>
+
+        <!-- Empty Filter Fallback -->
+        <div id="catalogEmptyState" class="text-center py-5 d-none">
+          <svg class="apollo-star text-gold mb-3" viewBox="0 0 32 32" width="18" height="18" aria-hidden="true">
+            <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+          </svg>
+          <p class="font-editorial fs-4 mb-3">No garments match the selected filter combination.</p>
+          <button type="button" id="resetFiltersBtn" class="btn-apollo-outline-dark">
+            RESET FILTERS
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4.5 THE ATELIER — CRAFTSMANSHIP & MICRO-DETAILS (Bootstrap 4-Col Grid)
+    ======================================================================== -->
+    <section id="craftsmanship" class="section-stone section-py border-top-light border-bottom-light">
+      <div class="container-xxl px-3 px-md-4 px-xl-5">
+        <!-- Section Header -->
+        <div class="text-center mx-auto atelier-header mb-5">
+          <p class="section-eyebrow mb-2">THE ATELIER</p>
+          <h2 class="section-heading mb-3">CRAFTSMANSHIP &amp; MICRO-DETAILS</h2>
+          <div class="section-star-divider my-3" aria-hidden="true">
+            <span class="star-hairline-dark"></span>
+            <svg class="apollo-star text-gold" viewBox="0 0 32 32" width="16" height="16">
+              <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+            </svg>
+            <span class="star-hairline-dark"></span>
+          </div>
+          <p class="section-lead mx-auto mb-0">
+            Every garment is assembled with archival discipline—from fiber weight and collar tension to custom screen pigments and woven signature trims.
+          </p>
+        </div>
+
+        <!-- 4 Symmetrical Close-Up Detail Cards -->
+        <div class="row g-3 g-md-4 mb-5 pb-lg-3">
+          <!-- Detail 1: Front Print -->
+          <div class="col-6 col-lg-3">
+            <article class="detail-card h-100">
+              <div class="detail-media">
+                <img
+                  src="images/atelier/detail-front-print.jpg"
+                  alt="Detail sablon depan wordmark APOLLO dan simbol bintang 8 sudut"
+                  loading="lazy"
+                >
+              </div>
+              <div class="detail-body pt-3">
+                <h3 class="detail-title mb-2">DETAIL SABLON DEPAN</h3>
+                <p class="detail-caption mb-0">
+                  Wordmark APOLLO dan simbol bintang 8 sudut dicetak presisi dengan tinta pigmen bertekstur halus di dada.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Detail 2: Back Print -->
+          <div class="col-6 col-lg-3">
+            <article class="detail-card h-100">
+              <div class="detail-media">
+                <img
+                  src="images/atelier/detail-back-print.jpg"
+                  alt="Detail sablon belakang grafis patung klasik Apollo dan kutipan filosofis"
+                  loading="lazy"
+                >
+              </div>
+              <div class="detail-body pt-3">
+                <h3 class="detail-title mb-2">DETAIL SABLON BELAKANG</h3>
+                <p class="detail-caption mb-0">
+                  Grafis artistik patung marmer klasik Apollo dan kutipan filosofis beresolusi tinggi dengan gradasi chiaroscuro.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Detail 3: Inner Label -->
+          <div class="col-6 col-lg-3">
+            <article class="detail-card h-100">
+              <div class="detail-media detail-media-studio">
+                <img
+                  src="images/atelier/detail-inner-label.jpg"
+                  alt="Detail label leher bagian dalam APOLLO yang rata dan nyaman di kulit"
+                  loading="lazy"
+                >
+              </div>
+              <div class="detail-body pt-3">
+                <h3 class="detail-title mb-2">DETAIL LABEL DALAM</h3>
+                <p class="detail-caption mb-0">
+                  Label leher dalam berkonstruksi halus dan rata di bagian kerah rib tebal agar tetap nyaman sepanjang hari.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Detail 4: Woven Side Tag -->
+          <div class="col-6 col-lg-3">
+            <article class="detail-card h-100">
+              <div class="detail-media">
+                <img
+                  src="images/atelier/detail-woven-tag.jpg"
+                  alt="Detail woven side tag hitam matte dengan bordir bintang 8 sudut emas"
+                  loading="lazy"
+                >
+              </div>
+              <div class="detail-body pt-3">
+                <h3 class="detail-title mb-2">DETAIL TAG SAMPING</h3>
+                <p class="detail-caption mb-0">
+                  Woven side tag hitam matte di garis jahitan bawah dengan bordir simbol bintang 8 sudut benang emas redup.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 3 Material Pillars with Thin Line-Art SVG Icons -->
+        <div class="material-pillars pt-5 border-top-light">
+          <div class="row g-4 g-lg-5">
+            <!-- Pillar 1 -->
+            <div class="col-12 col-md-4">
+              <div class="pillar-item text-center text-md-start d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3 gap-lg-4">
+                <div class="pillar-icon flex-shrink-0" aria-hidden="true">
+                  <svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <path d="M18 30V21" />
+                    <path d="M14.5 27.5C15.5 25.5 16.8 24.5 18 24.5C19.2 24.5 20.5 25.5 21.5 27.5" />
+                    <path d="M18 11.5C18 8.46 15.54 6 12.5 6C9.46 6 7 8.46 7 11.5C7 14.54 9.46 17 12.5 17" />
+                    <path d="M18 11.5C18 8.46 20.46 6 23.5 6C26.54 6 29 8.46 29 11.5C29 14.54 26.54 17 23.5 17" />
+                    <path d="M12.5 17C10.01 17 8 19.01 8 21.5C8 23.99 10.01 26 12.5 26C14.7 26 16.5 24.4 16.9 22.3" />
+                    <path d="M23.5 17C25.99 17 28 19.01 28 21.5C28 23.99 25.99 26 23.5 26C21.3 26 19.5 24.4 19.1 22.3" />
+                    <circle cx="18" cy="14.5" r="4.5" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="pillar-title mb-2">100% Cotton Premium</h3>
+                  <p class="pillar-copy mb-0">
+                    Heavyweight combed cotton 240gsm yang padat, terstruktur rapi, dan menjaga siluet bahu tetap tegas.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pillar 2 -->
+            <div class="col-12 col-md-4">
+              <div class="pillar-item text-center text-md-start d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3 gap-lg-4">
+                <div class="pillar-icon flex-shrink-0" aria-hidden="true">
+                  <svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <path d="M11 20C9.5 17.5 12.5 14.5 11 12C9.8 10 11 8 12 7" />
+                    <path d="M18 20C16.5 17.5 19.5 14.5 18 12C16.8 10 18 8 19 7" />
+                    <path d="M25 20C23.5 17.5 26.5 14.5 25 12C23.8 10 25 8 26 7" />
+                    <path d="M6 25.5C9 23.5 12 27.5 15 25.5C18 23.5 21 27.5 24 25.5C27 23.5 29 25.5 30 26.2" />
+                    <path d="M6 29.5C9 27.5 12 31.5 15 29.5C18 27.5 21 31.5 24 29.5C27 27.5 29 29.5 30 30.2" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="pillar-title mb-2">Breathable &amp; Comfortable</h3>
+                  <p class="pillar-copy mb-0">
+                    Sirkulasi udara optimal dengan anyaman lembut yang tetap sejuk dikenakan di iklim tropis sepanjang hari.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pillar 3 -->
+            <div class="col-12 col-md-4">
+              <div class="pillar-item text-center text-md-start d-flex flex-column flex-md-row align-items-center align-items-md-start gap-3 gap-lg-4">
+                <div class="pillar-icon flex-shrink-0" aria-hidden="true">
+                  <svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <polygon points="11,8 25,8 31,15.5 18,30 5,15.5" />
+                    <line x1="5" y1="15.5" x2="31" y2="15.5" />
+                    <polyline points="11,8 14,15.5 18,30 22,15.5 25,8" />
+                    <line x1="18" y1="8" x2="18" y2="15.5" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="pillar-title mb-2">High Quality Print</h3>
+                  <p class="pillar-copy mb-0">
+                    Tinta presisi tinggi yang menyatu ke dalam serat kain tanpa terasa kaku, menjaga ketajaman detail klasik.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4.6 OVERSIZED FIT — ARCHITECTURAL DRAPE (Bootstrap Grid + Table)
+    ======================================================================== -->
+    <section id="fit-guide" class="section-alabaster section-py">
+      <div class="container-xxl px-3 px-md-4 px-xl-5">
+        <!-- Section Header -->
+        <div class="row align-items-end justify-content-between mb-5 gy-3">
+          <div class="col-12 col-lg-7">
+            <p class="section-eyebrow mb-2">SILHOUETTE &amp; PROPORTION</p>
+            <h2 class="section-heading mb-0">OVERSIZED FIT — ARCHITECTURAL DRAPE</h2>
+          </div>
+          <div class="col-12 col-lg-5 text-lg-end">
+            <p class="section-lead mb-0 ms-lg-auto">
+              Dirancang dengan konstruksi <em>drop-shoulder</em> proporsional, panjang lengan mendekati siku, dan badan lapang yang tetap jatuh rapi.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3-Angle Silhouette Gallery (Front, Side, Back) -->
+        <div class="row g-4 mb-5">
+          <div class="col-12 col-md-4">
+            <figure class="fit-angle-card mb-0">
+              <div class="fit-studio-canvas">
+                <img
+                  src="images/depan baju putih.jpg"
+                  alt="Tampak depan siluet Oversized Fit APOLLO Cream Tee"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="fit-caption pt-3 d-flex justify-content-between align-items-baseline">
+                <span class="fit-angle-label">FRONT VIEW</span>
+                <span class="fit-angle-note">Structured Collar &amp; Wide Chest</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <figure class="fit-angle-card mb-0">
+              <div class="fit-studio-canvas">
+                <img
+                  src="images/atelier/fit-side.jpg"
+                  alt="Tampak samping siluet drop shoulder Oversized Fit APOLLO"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="fit-caption pt-3 d-flex justify-content-between align-items-baseline">
+                <span class="fit-angle-label">SIDE PROFILE</span>
+                <span class="fit-angle-note">Architectural Drop-Shoulder</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <figure class="fit-angle-card mb-0">
+              <div class="fit-studio-canvas">
+                <img
+                  src="images/belakang baju putih.jpg"
+                  alt="Tampak belakang siluet Oversized Fit APOLLO dengan grafis marmer"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="fit-caption pt-3 d-flex justify-content-between align-items-baseline">
+                <span class="fit-angle-label">BACK VIEW</span>
+                <span class="fit-angle-note">Balanced Canvas Proportion</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Minimalist Size Table + Unit Toggle -->
+        <div class="fit-table-panel pt-5 border-top-light">
+          <div class="row align-items-start g-4 g-lg-5">
+            <div class="col-12 col-lg-4">
+              <p class="section-eyebrow mb-2">SIZE SPECIFICATIONS</p>
+              <h3 class="font-display fs-5 tracking-wide text-uppercase mb-3">Oversized Fit Chart</h3>
+              <p class="small-body text-muted-light mb-4">
+                Pilih ukuran reguler Anda untuk potongan <em>oversized</em> khas APOLLO, atau turun satu ukuran untuk siluet lebih pas di bahu. Toleransi jahitan ±1–1,5 cm.
+              </p>
+
+              <div class="d-flex flex-wrap align-items-center gap-3">
+                <div class="unit-toggle-group" role="group" aria-label="Toggle measurement unit">
+                  <button type="button" class="unit-toggle-btn active" data-unit="cm" aria-pressed="true">CM</button>
+                  <button type="button" class="unit-toggle-btn" data-unit="in" aria-pressed="false">IN</button>
+                </div>
+
+                <button type="button" class="btn-apollo-underline-dark" data-bs-toggle="modal" data-bs-target="#sizeGuideModal">
+                  FULL SIZE GUIDE
+                </button>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-8">
+              <div class="table-responsive">
+                <table class="table apollo-table mb-0" aria-label="APOLLO Oversized Tee Size Specifications">
+                  <thead>
+                    <tr>
+                      <th scope="col">Size</th>
+                      <th scope="col">Lebar Dada <span class="unit-suffix">(cm)</span></th>
+                      <th scope="col">Panjang Baju <span class="unit-suffix">(cm)</span></th>
+                      <th scope="col">Panjang Lengan <span class="unit-suffix">(cm)</span></th>
+                      <th scope="col">Lebar Bahu <span class="unit-suffix">(cm)</span></th>
+                    </tr>
+                  </thead>
+                  <tbody id="inlineSizeTableBody">
+                    <tr>
+                      <th scope="row">S</th>
+                      <td data-cm="56">56</td>
+                      <td data-cm="71">71</td>
+                      <td data-cm="22">22</td>
+                      <td data-cm="52">52</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">M</th>
+                      <td data-cm="59">59</td>
+                      <td data-cm="74">74</td>
+                      <td data-cm="23.5">23.5</td>
+                      <td data-cm="55">55</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">L</th>
+                      <td data-cm="62">62</td>
+                      <td data-cm="77">77</td>
+                      <td data-cm="25">25</td>
+                      <td data-cm="58">58</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">XL</th>
+                      <td data-cm="65">65</td>
+                      <td data-cm="80">80</td>
+                      <td data-cm="26.5">26.5</td>
+                      <td data-cm="61">61</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4.7 THE MAISON — BRAND PHILOSOPHY (Bootstrap Split 2-Col, Dark Obsidian)
+    ======================================================================== -->
+    <section id="the-maison" class="section-obsidian section-py">
+      <div class="container-xxl px-3 px-md-4 px-xl-5">
+        <div class="row align-items-center g-4 g-lg-5">
+          <!-- Left Column: Classical Marble Apollo Bust Portrait -->
+          <div class="col-12 col-lg-6">
+            <div class="maison-sculpture-frame">
+              <img
+                src="images/atelier/maison-sculpture.jpg"
+                alt="Patung marmer klasik Dewa Apollo dengan pencahayaan chiaroscuro dan lingkaran matahari emas"
+                class="w-100 h-100 object-fit-cover"
+                loading="lazy"
+              >
+            </div>
+          </div>
+
+          <!-- Right Column: Editorial Narrative & Quote -->
+          <div class="col-12 col-lg-6">
+            <div class="maison-narrative ps-lg-4 ps-xl-5">
+              <p class="section-eyebrow text-gold mb-3">THE MAISON</p>
+
+              <blockquote class="maison-quote font-editorial fst-italic mb-4">
+                “The sun rises not only to light the world, but to remind us that there is still beauty in every tomorrow.”
+              </blockquote>
+
+              <div class="maison-divider my-4" aria-hidden="true">
+                <svg class="apollo-star text-gold" viewBox="0 0 32 32" width="16" height="16">
+                  <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+                </svg>
+                <span class="maison-hairline"></span>
+              </div>
+
+              <p class="maison-copy mb-4">
+                Born from a dialogue between quiet European craftsmanship and classical Greco-Roman sculpture, <strong>APOLLO CLOTHING CO.</strong> approaches everyday silhouettes with the permanence of gallery stonework.
+              </p>
+
+              <p class="maison-copy mb-5">
+                Every seam, fabric weight, and chiaroscuro print is calibrated for calm presence—proving that contemporary streetwear can embody heritage restraint. <em>More Than Just Clothes.</em>
+              </p>
+
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-4 pt-4 border-top-dark">
+                <div>
+                  <span class="d-block small-caps text-ivory">APOLLO CLOTHING CO.</span>
+                  <span class="small-caps text-muted-dark">MORE THAN JUST CLOTHES.</span>
+                </div>
+                <a href="#lookbook" class="btn-apollo-outline-light">
+                  VIEW LOOKBOOK
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4.8 EDITORIAL LOOKBOOK GALLERY (Bootstrap Asymmetric Grid)
+    ======================================================================== -->
+    <section id="lookbook" class="section-alabaster section-py">
+      <div class="container-xxl px-3 px-md-4 px-xl-5">
+        <!-- Section Header -->
+        <div class="row align-items-end justify-content-between mb-5 gy-3">
+          <div class="col-12 col-lg-6">
+            <p class="section-eyebrow mb-2">CAMPAIGN ARCHIVE</p>
+            <h2 class="section-heading mb-0">EDITORIAL LOOKBOOK</h2>
+          </div>
+          <div class="col-12 col-lg-5 text-lg-end">
+            <p class="section-lead mb-0 ms-lg-auto">
+              Captured in warm travertine light against monumental stone geometry—a study in shadow, proportion, and stillness.
+            </p>
+          </div>
+        </div>
+
+        <!-- Asymmetric Row 1: col-lg-7 + col-lg-5 -->
+        <div class="row g-4 g-lg-5 mb-4 mb-lg-5 align-items-stretch">
+          <div class="col-12 col-lg-7">
+            <figure class="lookbook-item lookbook-tall mb-0">
+              <div class="lookbook-img-wrap">
+                <img
+                  src="images/model cowo baju putih.jpg"
+                  alt="Editorial Look 01 — APOLLO God of Light Oversized Tee Cream di arsitektur batu klasik"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="lookbook-caption">
+                <div>
+                  <span class="lookbook-label d-block">LOOK I — ALABASTER LIGHT</span>
+                  <span class="lookbook-sub font-editorial fst-italic">“God of Light” Oversized Tee in Cream</span>
+                </div>
+                <button type="button" class="lookbook-shop-btn" data-quickview-id="APL-01">
+                  SHOP PIECE
+                </button>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <figure class="lookbook-item lookbook-tall mb-0">
+              <div class="lookbook-img-wrap">
+                <img
+                  src="images/model cewe baju hitam.jpg"
+                  alt="Editorial Look 02 — APOLLO God of Light Oversized Tee Black di cahaya sore"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="lookbook-caption">
+                <div>
+                  <span class="lookbook-label d-block">LOOK II — OBSIDIAN STUDY</span>
+                  <span class="lookbook-sub font-editorial fst-italic">“God of Light” Oversized Tee in Black</span>
+                </div>
+                <button type="button" class="lookbook-shop-btn" data-quickview-id="APL-03">
+                  SHOP PIECE
+                </button>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Asymmetric Row 2 (Alternating): col-lg-5 + col-lg-7 -->
+        <div class="row g-4 g-lg-5 align-items-stretch">
+          <div class="col-12 col-lg-5">
+            <figure class="lookbook-item lookbook-tall mb-0">
+              <div class="lookbook-img-wrap">
+                <img
+                  src="images/model cewe baju putih.jpg"
+                  alt="Editorial Look 03 — APOLLO God of Light Oversized Tee Cream tampak belakang"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="lookbook-caption">
+                <div>
+                  <span class="lookbook-label d-block">LOOK III — TRAVERTINE FORM</span>
+                  <span class="lookbook-sub font-editorial fst-italic">Relaxed Unisex Drop-Shoulder in Cream</span>
+                </div>
+                <button type="button" class="lookbook-shop-btn" data-quickview-id="APL-01">
+                  SHOP PIECE
+                </button>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <figure class="lookbook-item lookbook-tall mb-0">
+              <div class="lookbook-img-wrap">
+                <img
+                  src="images/model cowo baju hitam.jpg"
+                  alt="Editorial Look 04 — APOLLO God of Light Oversized Tee Black di bawah bayangan arsitektur"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="lookbook-caption">
+                <div>
+                  <span class="lookbook-label d-block">LOOK IV — CHIAROSCURO</span>
+                  <span class="lookbook-sub font-editorial fst-italic">Heavyweight 240gsm Cotton in Deep Obsidian</span>
+                </div>
+                <button type="button" class="lookbook-shop-btn" data-quickview-id="APL-03">
+                  SHOP PIECE
+                </button>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       4.9 MINIMALIST LUXURY FOOTER (Dark Obsidian, Hairline Dividers)
+  ========================================================================== -->
+  <footer class="site-footer section-obsidian">
+    <div class="container-xxl px-3 px-md-4 px-xl-5">
+      <!-- Top Brand Crest -->
+      <div class="footer-crest text-center py-5 border-bottom-dark">
+        <a href="#top" class="d-inline-flex flex-column align-items-center text-decoration-none">
+          <span class="footer-wordmark">APOLLO CLOTHING CO.</span>
+          <svg class="apollo-star text-gold my-3" viewBox="0 0 32 32" width="18" height="18" aria-hidden="true">
+            <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+          </svg>
+          <span class="font-editorial fst-italic text-muted-dark fs-5">More Than Just Clothes.</span>
+        </a>
+      </div>
+
+      <!-- Middle Columns -->
+      <div class="row g-4 g-lg-5 py-5">
+        <!-- Collections -->
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading mb-3">COLLECTIONS</h3>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><a href="#collection" data-footer-filter="Oversized Tees">God of Light Tee</a></li>
+            <li><a href="#collection" data-footer-filter="Outerwear & Essentials">Classical Essentials</a></li>
+            <li><a href="#lookbook">Editorial Lookbook</a></li>
+          </ul>
+        </div>
+
+        <!-- Client Services -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <h3 class="footer-heading mb-3">CLIENT SERVICES</h3>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><button type="button" class="footer-link-btn" data-bs-toggle="modal" data-bs-target="#sizeGuideModal">Size Guide</button></li>
+            <li><button type="button" class="footer-link-btn" data-service-topic="care">Care Instructions</button></li>
+            <li><button type="button" class="footer-link-btn" data-service-topic="shipping">Shipping &amp; Returns</button></li>
+            <li><button type="button" class="footer-link-btn" data-service-topic="contact">Contact Atelier</button></li>
+          </ul>
+        </div>
+
+        <!-- The Maison -->
+        <div class="col-12 col-md-4 col-lg-3">
+          <h3 class="footer-heading mb-3">THE MAISON</h3>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><a href="#the-maison">Philosophy</a></li>
+            <li><a href="#craftsmanship">Craftsmanship</a></li>
+            <li><button type="button" class="footer-link-btn" data-service-topic="authenticity">Authenticity &amp; Woven Seal</button></li>
+          </ul>
+        </div>
+
+        <!-- Private Newsletter -->
+        <div class="col-12 col-lg-4">
+          <h3 class="footer-heading mb-3">PRIVATE NEWSLETTER</h3>
+          <p class="footer-newsletter-copy mb-4">
+            Receive private invitations to archival drops, seasonal editions, and atelier dispatches.
+          </p>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <label for="newsletterEmail" class="visually-hidden">Email Address</label>
+            <div class="d-flex align-items-end gap-3 border-bottom-dark pb-2">
+              <input
+                type="email"
+                id="newsletterEmail"
+                name="email"
+                class="apollo-input-dark flex-grow-1"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required
+              >
+              <button type="submit" class="newsletter-submit-btn">SUBSCRIBE</button>
+            </div>
+            <p id="newsletterFeedback" class="newsletter-feedback mt-3 mb-0" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Bar -->
+      <div class="footer-bottom py-4 border-top-dark d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+        <p class="mb-0 footer-legal">&copy; 2026 APOLLO CLOTHING CO. All Rights Reserved.</p>
+        <p class="mb-0 footer-legal">JAKARTA ATELIER — ARCHIVAL EDITION</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       5.1 QUICK VIEW PRODUCT MODAL (Bootstrap 5.3 Modal)
+  ========================================================================== -->
+  <div
+    class="modal fade apollo-modal"
+    id="quickViewModal"
+    tabindex="-1"
+    aria-labelledby="qvTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content apollo-modal-content">
+        <button type="button" class="apollo-modal-close" data-bs-dismiss="modal" aria-label="Close product quick view">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+            <line x1="1" y1="1" x2="17" y2="17" />
+            <line x1="17" y1="1" x2="1" y2="17" />
+          </svg>
+        </button>
+
+        <div class="modal-body p-0">
+          <div class="row g-0">
+            <!-- Left Gallery Column -->
+            <div class="col-12 col-lg-6 qv-gallery-col">
+              <div class="qv-main-stage">
+                <img id="qvMainImage" src="" alt="" class="qv-main-img">
+                <div id="qvViewToggle" class="qv-view-controls" role="group" aria-label="Product angle selector">
+                  <!-- Populated dynamically: FRONT / BACK / EDITORIAL -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Details Column -->
+            <div class="col-12 col-lg-6 p-4 p-md-5 d-flex flex-column justify-content-between">
+              <div>
+                <p id="qvCategory" class="section-eyebrow mb-2"></p>
+                <h2 id="qvTitle" class="qv-product-title mb-2"></h2>
+                <p id="qvPrice" class="qv-product-price mb-4"></p>
+
+                <p id="qvDescription" class="small-body text-muted-light mb-4"></p>
+
+                <div class="qv-spec-box py-3 mb-4 border-top-light border-bottom-light">
+                  <span class="small-caps d-block text-muted-light mb-1">CRAFT &amp; MATERIAL</span>
+                  <span id="qvMaterial" class="qv-material-text"></span>
+                </div>
+
+                <!-- Interactive Colorway Selector -->
+                <div class="mb-4">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="small-caps">Colorway</span>
+                    <span id="qvSelectedColorLabel" class="small-caps text-muted-light"></span>
+                  </div>
+                  <div id="qvColorOptions" class="d-flex flex-wrap gap-2" role="radiogroup" aria-label="Select colorway">
+                    <!-- Rendered dynamically -->
+                  </div>
+                </div>
+
+                <!-- Interactive Size Selector -->
+                <div class="mb-4">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="small-caps">Size (Oversized Fit)</span>
+                    <button type="button" id="qvSizeGuideLink" class="btn-apollo-text-sm">
+                      Size Guide
+                    </button>
+                  </div>
+                  <div id="qvSizeOptions" class="d-flex flex-wrap gap-2" role="radiogroup" aria-label="Select size">
+                    <button type="button" class="size-option-btn" data-size="S">S</button>
+                    <button type="button" class="size-option-btn" data-size="M">M</button>
+                    <button type="button" class="size-option-btn active" data-size="L">L</button>
+                    <button type="button" class="size-option-btn" data-size="XL">XL</button>
+                  </div>
+                </div>
+
+                <!-- Quantity Control -->
+                <div class="mb-4">
+                  <span class="small-caps d-block mb-2">Quantity</span>
+                  <div class="qty-stepper d-inline-flex align-items-center">
+                    <button type="button" id="qvQtyMinus" class="qty-btn" aria-label="Decrease quantity">&minus;</button>
+                    <span id="qvQtyValue" class="qty-display" aria-live="polite">1</span>
+                    <button type="button" id="qvQtyPlus" class="qty-btn" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Primary Action -->
+              <div class="pt-3">
+                <button type="button" id="qvAddToBagBtn" class="btn-apollo-solid-dark w-100">
+                  ADD TO BAG
+                </button>
+                <p class="qv-atelier-note text-center mt-3 mb-0">
+                  Complimentary archival packaging with every atelier order.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       5.2 SHOPPING BAG OFFCANVAS (Bootstrap 5.3 Offcanvas — Right Slide)
+  ========================================================================== -->
+  <div
+    class="offcanvas offcanvas-end apollo-offcanvas apollo-offcanvas-light"
+    tabindex="-1"
+    id="cartOffcanvas"
+    aria-labelledby="cartOffcanvasLabel"
+  >
+    <div class="offcanvas-header px-4 py-4 border-bottom-light">
+      <div>
+        <h2 id="cartOffcanvasLabel" class="font-display fs-6 tracking-widest text-uppercase mb-0">
+          SHOPPING BAG (<span id="cartDrawerCount">0</span>)
+        </h2>
+      </div>
+      <button type="button" class="apollo-close-btn" data-bs-dismiss="offcanvas" aria-label="Close shopping bag">
+        <svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+          <line x1="1" y1="1" x2="17" y2="17" />
+          <line x1="17" y1="1" x2="1" y2="17" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="offcanvas-body d-flex flex-column p-0">
+      <!-- Empty State -->
+      <div id="cartEmptyState" class="cart-empty-state flex-grow-1 d-flex flex-column align-items-center justify-content-center text-center px-4 py-5">
+        <svg class="apollo-star text-gold mb-3" viewBox="0 0 32 32" width="20" height="20" aria-hidden="true">
+          <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+        </svg>
+        <p class="font-editorial fst-italic fs-4 mb-2">Your bag is currently empty.</p>
+        <p class="small-body text-muted-light mb-4">
+          Explore Collection 01 to discover heavyweight essentials crafted as modern relics.
+        </p>
+        <button type="button" class="btn-apollo-outline-dark" data-scroll-target="#collection">
+          EXPLORE COLLECTION
+        </button>
+      </div>
+
+      <!-- Items List -->
+      <div id="cartItemsList" class="cart-items-scroll flex-grow-1 px-4 py-3 d-none">
+        <!-- Rendered by script.js -->
+      </div>
+
+      <!-- Summary Footer -->
+      <div id="cartFooter" class="cart-footer px-4 py-4 border-top-light d-none">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <span class="small-caps text-muted-light">Atelier Delivery</span>
+          <span class="small-caps">Complimentary</span>
+        </div>
+        <div class="d-flex justify-content-between align-items-baseline mb-4 pt-2 border-top-light">
+          <span class="small-caps">Subtotal</span>
+          <span id="cartSubtotal" class="cart-subtotal-amount">Rp 0</span>
+        </div>
+        <button type="button" id="proceedCheckoutBtn" class="btn-apollo-solid-dark w-100">
+          PROCEED TO CHECKOUT
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       5.3 BOUTIQUE CHECKOUT SUMMARY MODAL (Bootstrap 5.3 Modal)
+  ========================================================================== -->
+  <div
+    class="modal fade apollo-modal"
+    id="checkoutModal"
+    tabindex="-1"
+    aria-labelledby="checkoutModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content apollo-modal-content">
+        <div class="modal-header px-4 px-md-5 py-4 border-bottom-light">
+          <div>
+            <p class="section-eyebrow mb-1">APOLLO ATELIER</p>
+            <h2 id="checkoutModalLabel" class="font-display fs-5 tracking-widest text-uppercase mb-0">
+              BOUTIQUE CHECKOUT SUMMARY
+            </h2>
+          </div>
+          <button type="button" class="apollo-close-btn" data-bs-dismiss="modal" aria-label="Close checkout">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+              <line x1="1" y1="1" x2="17" y2="17" />
+              <line x1="17" y1="1" x2="1" y2="17" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body p-4 p-md-5">
+          <!-- Phase 1: Delivery Details & Order Review -->
+          <div id="checkoutFormView" class="row g-4 g-lg-5">
+            <!-- Left: Shipping & Payment Form -->
+            <div class="col-12 col-lg-7">
+              <h3 class="small-caps mb-4 pb-2 border-bottom-light">Shipping Details</h3>
+              <form id="checkoutForm" novalidate>
+                <div class="mb-4">
+                  <label for="checkoutName" class="apollo-form-label">Nama Lengkap</label>
+                  <input
+                    type="text"
+                    id="checkoutName"
+                    name="fullName"
+                    class="form-control apollo-form-input"
+                    placeholder="Masukkan nama lengkap penerima"
+                    autocomplete="name"
+                    required
+                  >
+                  <div class="invalid-feedback">Mohon masukkan nama lengkap Anda.</div>
+                </div>
+
+                <div class="mb-4">
+                  <label for="checkoutWhatsapp" class="apollo-form-label">Nomor WhatsApp</label>
+                  <input
+                    type="tel"
+                    id="checkoutWhatsapp"
+                    name="whatsapp"
+                    class="form-control apollo-form-input"
+                    placeholder="Contoh: 0812 3456 7890"
+                    autocomplete="tel"
+                    required
+                  >
+                  <div class="invalid-feedback">Mohon masukkan nomor WhatsApp yang valid (minimal 9 digit).</div>
+                </div>
+
+                <div class="mb-4">
+                  <label for="checkoutAddress" class="apollo-form-label">Alamat Pengiriman</label>
+                  <textarea
+                    id="checkoutAddress"
+                    name="address"
+                    rows="3"
+                    class="form-control apollo-form-input"
+                    placeholder="Jalan, nomor rumah, kecamatan, kota, dan kode pos"
+                    autocomplete="street-address"
+                    required
+                  ></textarea>
+                  <div class="invalid-feedback">Mohon lengkapi alamat pengiriman Anda.</div>
+                </div>
+
+                <fieldset class="mb-4">
+                  <legend class="apollo-form-label mb-3">Metode Pembayaran</legend>
+                  <div class="row g-3">
+                    <div class="col-12 col-sm-4">
+                      <label class="payment-option-card">
+                        <input type="radio" name="paymentMethod" value="Virtual Account (BCA / Mandiri)" checked>
+                        <span class="payment-option-body">
+                          <span class="payment-option-title">Virtual Account</span>
+                          <span class="payment-option-sub">BCA, Mandiri, BNI</span>
+                        </span>
+                      </label>
+                    </div>
+                    <div class="col-12 col-sm-4">
+                      <label class="payment-option-card">
+                        <input type="radio" name="paymentMethod" value="QRIS Atelier Instant">
+                        <span class="payment-option-body">
+                          <span class="payment-option-title">QRIS Instant</span>
+                          <span class="payment-option-sub">All E-Wallets &amp; Banks</span>
+                        </span>
+                      </label>
+                    </div>
+                    <div class="col-12 col-sm-4">
+                      <label class="payment-option-card">
+                        <input type="radio" name="paymentMethod" value="Credit / Debit Card">
+                        <span class="payment-option-body">
+                          <span class="payment-option-title">Card Payment</span>
+                          <span class="payment-option-sub">Visa, Mastercard</span>
+                        </span>
+                      </label>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <button type="submit" class="btn-apollo-solid-dark w-100 mt-2">
+                  COMPLETE ATELIER ORDER
+                </button>
+              </form>
+            </div>
+
+            <!-- Right: Itemized Order Summary -->
+            <div class="col-12 col-lg-5">
+              <div class="checkout-summary-panel p-4">
+                <h3 class="small-caps mb-4 pb-2 border-bottom-light">Order Summary</h3>
+                <div id="checkoutSummaryItems" class="d-flex flex-column gap-3 mb-4">
+                  <!-- Populated by script.js -->
+                </div>
+                <div class="pt-3 border-top-light">
+                  <div class="d-flex justify-content-between small-body text-muted-light mb-2">
+                    <span>Subtotal</span>
+                    <span id="checkoutSubtotal">Rp 0</span>
+                  </div>
+                  <div class="d-flex justify-content-between small-body text-muted-light mb-3">
+                    <span>Signature Atelier Shipping</span>
+                    <span>Complimentary</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-baseline pt-3 border-top-light">
+                    <span class="small-caps">Total</span>
+                    <span id="checkoutTotal" class="cart-subtotal-amount">Rp 0</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 2: Elegant Order Confirmation -->
+          <div id="checkoutConfirmationView" class="text-center py-4 py-md-5 mx-auto d-none" style="max-width: 600px;">
+            <svg class="apollo-star text-gold mb-4" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+              <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+            </svg>
+            <p class="section-eyebrow text-gold mb-2">ORDER CONFIRMED</p>
+            <h3 class="font-display fs-3 tracking-wide text-uppercase mb-3">Thank You for Your Order</h3>
+            <p class="font-editorial fst-italic fs-5 text-muted-light mb-4">
+              “Light Guides Those Who Seek More.”
+            </p>
+
+            <div class="confirmation-receipt text-start p-3 p-sm-4 mb-4">
+              <div class="d-flex flex-wrap justify-content-between gap-2 py-2 border-bottom-light">
+                <span class="small-caps text-muted-light">Order Reference</span>
+                <span id="confirmOrderNumber" class="font-display fw-medium tracking-wide">APL-2026-0000</span>
+              </div>
+              <div class="d-flex flex-wrap justify-content-between gap-2 py-2 border-bottom-light">
+                <span class="small-caps text-muted-light">Recipient</span>
+                <span id="confirmCustomerName" class="small-body text-end"></span>
+              </div>
+              <div class="d-flex flex-wrap justify-content-between gap-2 py-2 border-bottom-light">
+                <span class="small-caps text-muted-light">WhatsApp Dispatch</span>
+                <span id="confirmWhatsapp" class="small-body text-end"></span>
+              </div>
+              <div class="d-flex flex-wrap justify-content-between gap-2 py-2 border-bottom-light">
+                <span class="small-caps text-muted-light">Payment Method</span>
+                <span id="confirmPayment" class="small-body text-end"></span>
+              </div>
+              <div class="d-flex flex-wrap justify-content-between gap-2 pt-3">
+                <span class="small-caps">Total Paid</span>
+                <span id="confirmTotal" class="fw-medium"></span>
+              </div>
+            </div>
+
+            <p class="small-body text-muted-light mb-4">
+              Concierge kami akan mengirimkan konfirmasi resi dan instruksi penyelesaian melalui WhatsApp Anda.
+            </p>
+            <button type="button" class="btn-apollo-solid-dark px-5" data-bs-dismiss="modal">
+              RETURN TO BOUTIQUE
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       5.4 LIVE SEARCH OVERLAY MODAL (Bootstrap 5.3 Modal)
+  ========================================================================== -->
+  <div
+    class="modal fade apollo-modal"
+    id="searchModal"
+    tabindex="-1"
+    aria-labelledby="searchModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content apollo-modal-content">
+        <div class="modal-header px-4 px-md-5 py-4 border-bottom-light">
+          <h2 id="searchModalLabel" class="font-display fs-6 tracking-widest text-uppercase mb-0">
+            SEARCH THE COLLECTION
+          </h2>
+          <button type="button" class="apollo-close-btn" data-bs-dismiss="modal" aria-label="Close search">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+              <line x1="1" y1="1" x2="17" y2="17" />
+              <line x1="17" y1="1" x2="1" y2="17" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body p-4 p-md-5">
+          <div class="search-input-wrap pb-3 mb-4">
+            <label for="liveSearchInput" class="visually-hidden">Search by product name, category, or color</label>
+            <div class="d-flex align-items-center gap-3">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" class="text-muted-light flex-shrink-0" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5" />
+                <line x1="16.65" y1="16.65" x2="21.5" y2="21.5" />
+              </svg>
+              <input
+                type="search"
+                id="liveSearchInput"
+                class="search-live-input flex-grow-1"
+                placeholder="Search pieces, colorways (Cream, Charcoal, Black), or categories..."
+                autocomplete="off"
+              >
+            </div>
+          </div>
+
+          <!-- Quick Suggestion Pills -->
+          <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+            <span class="small-caps text-muted-light me-2">Curated:</span>
+            <button type="button" class="search-suggestion-btn" data-search-term="God of Light">God of Light</button>
+            <button type="button" class="search-suggestion-btn" data-search-term="Cream">Cream</button>
+            <button type="button" class="search-suggestion-btn" data-search-term="Charcoal">Charcoal</button>
+            <button type="button" class="search-suggestion-btn" data-search-term="Hoodie">Hoodie</button>
+            <button type="button" class="search-suggestion-btn" data-search-term="Trousers">Trousers</button>
+          </div>
+
+          <p id="searchStatus" class="small-caps text-muted-light mb-3" aria-live="polite"></p>
+          <div id="searchResultsList" class="row g-3">
+            <!-- Populated in real time by script.js -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       5.5 SIZE GUIDE MODAL (Bootstrap 5.3 Modal + Tabs + Accordion)
+  ========================================================================== -->
+  <div
+    class="modal fade apollo-modal"
+    id="sizeGuideModal"
+    tabindex="-1"
+    aria-labelledby="sizeGuideModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content apollo-modal-content">
+        <div class="modal-header px-4 px-md-5 py-4 border-bottom-light">
+          <div>
+            <p class="section-eyebrow mb-1">ARCHITECTURAL FIT</p>
+            <h2 id="sizeGuideModalLabel" class="font-display fs-5 tracking-widest text-uppercase mb-0">
+              APOLLO SIZE GUIDE
+            </h2>
+          </div>
+          <button type="button" class="apollo-close-btn" data-bs-dismiss="modal" aria-label="Close size guide">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+              <line x1="1" y1="1" x2="17" y2="17" />
+              <line x1="17" y1="1" x2="1" y2="17" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body p-4 p-md-5">
+          <!-- Bootstrap 5.3 Nav Tabs (Custom Luxury Override) -->
+          <ul class="nav nav-tabs apollo-tabs mb-4" id="sizeGuideTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="tab-tees-btn" data-bs-toggle="tab" data-bs-target="#tab-tees" type="button" role="tab" aria-controls="tab-tees" aria-selected="true">
+                Oversized Tees &amp; Tops
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="tab-outerwear-btn" data-bs-toggle="tab" data-bs-target="#tab-outerwear" type="button" role="tab" aria-controls="tab-outerwear" aria-selected="false">
+                Outerwear &amp; Trousers
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="tab-measure-btn" data-bs-toggle="tab" data-bs-target="#tab-measure" type="button" role="tab" aria-controls="tab-measure" aria-selected="false">
+                Fit &amp; Care Notes
+              </button>
+            </li>
+          </ul>
+
+          <div class="tab-content" id="sizeGuideTabContent">
+            <!-- Tab 1: Oversized Tees -->
+            <div class="tab-pane fade show active" id="tab-tees" role="tabpanel" aria-labelledby="tab-tees-btn">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <span class="small-caps text-muted-light">Garment Measurements (Flat)</span>
+                <div class="unit-toggle-group" role="group" aria-label="Toggle modal unit">
+                  <button type="button" class="unit-toggle-btn active" data-unit="cm" aria-pressed="true">CM</button>
+                  <button type="button" class="unit-toggle-btn" data-unit="in" aria-pressed="false">IN</button>
+                </div>
+              </div>
+              <div class="table-responsive mb-4">
+                <table class="table apollo-table mb-0">
+                  <thead>
+                    <tr>
+                      <th scope="col">Size</th>
+                      <th scope="col">Lebar Dada <span class="unit-suffix">(cm)</span></th>
+                      <th scope="col">Panjang Baju <span class="unit-suffix">(cm)</span></th>
+                      <th scope="col">Panjang Lengan <span class="unit-suffix">(cm)</span></th>
+                      <th scope="col">Lebar Bahu <span class="unit-suffix">(cm)</span></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">S</th>
+                      <td data-cm="56">56</td>
+                      <td data-cm="71">71</td>
+                      <td data-cm="22">22</td>
+                      <td data-cm="52">52</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">M</th>
+                      <td data-cm="59">59</td>
+                      <td data-cm="74">74</td>
+                      <td data-cm="23.5">23.5</td>
+                      <td data-cm="55">55</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">L</th>
+                      <td data-cm="62">62</td>
+                      <td data-cm="77">77</td>
+                      <td data-cm="25">25</td>
+                      <td data-cm="58">58</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">XL</th>
+                      <td data-cm="65">65</td>
+                      <td data-cm="80">80</td>
+                      <td data-cm="26.5">26.5</td>
+                      <td data-cm="61">61</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="small-body text-muted-light mb-0">
+                Model referensi pria (182 cm) mengenakan ukuran <strong>L</strong>; model referensi wanita (168 cm) mengenakan ukuran <strong>M</strong> untuk jatuhnya bahu <em>oversized</em> alami.
+              </p>
+            </div>
+
+            <!-- Tab 2: Outerwear & Trousers -->
+            <div class="tab-pane fade" id="tab-outerwear" role="tabpanel" aria-labelledby="tab-outerwear-btn">
+              <p class="small-caps text-muted-light mb-3">Solstice Heavyweight Hoodie &amp; Atrium Trousers (cm)</p>
+              <div class="table-responsive">
+                <table class="table apollo-table mb-0">
+                  <thead>
+                    <tr>
+                      <th scope="col">Size</th>
+                      <th scope="col">Hoodie Chest</th>
+                      <th scope="col">Hoodie Length</th>
+                      <th scope="col">Trousers Waist</th>
+                      <th scope="col">Trousers Outseam</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">S</th>
+                      <td>61</td>
+                      <td>67</td>
+                      <td>74–78</td>
+                      <td>102</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">M</th>
+                      <td>64</td>
+                      <td>70</td>
+                      <td>79–83</td>
+                      <td>105</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">L</th>
+                      <td>67</td>
+                      <td>73</td>
+                      <td>84–88</td>
+                      <td>108</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">XL</th>
+                      <td>70</td>
+                      <td>76</td>
+                      <td>89–94</td>
+                      <td>110</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Tab 3: Fit & Care Notes (Bootstrap 5.3 Accordion) -->
+            <div class="tab-pane fade" id="tab-measure" role="tabpanel" aria-labelledby="tab-measure-btn">
+              <div class="accordion apollo-accordion" id="fitFaqAccordion">
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqMeasure" aria-expanded="true" aria-controls="faqMeasure">
+                      How to Measure Correctly
+                    </button>
+                  </h3>
+                  <div id="faqMeasure" class="accordion-collapse collapse show" data-bs-parent="#fitFaqAccordion">
+                    <div class="accordion-body">
+                      Letakkan kaos favorit Anda secara rata di permukaan datar. Ukur <strong>Lebar Dada</strong> dari ketiak kiri ke ketiak kanan, serta <strong>Panjang Baju</strong> dari titik tertinggi kerah bahu hingga keliman bawah.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqShrink" aria-expanded="false" aria-controls="faqShrink">
+                      Pre-Shrunk 240gsm Cotton Care
+                    </button>
+                  </h3>
+                  <div id="faqShrink" class="accordion-collapse collapse" data-bs-parent="#fitFaqAccordion">
+                    <div class="accordion-body">
+                      Kain 100% Cotton Premium APOLLO telah melalui proses stabilisasi serat. Cuci dengan air dingin dalam posisi terbalik (<em>inside out</em>), hindari mesin pengering suhu tinggi, dan setrika uap ringan tanpa menyentuh langsung area sablon.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqExchange" aria-expanded="false" aria-controls="faqExchange">
+                      Size Exchange Guarantee
+                    </button>
+                  </h3>
+                  <div id="faqExchange" class="accordion-collapse collapse" data-bs-parent="#fitFaqAccordion">
+                    <div class="accordion-body">
+                      Penukaran ukuran dapat diajukan dalam 7 hari kalender sejak paket diterima selama garment belum dicuci dan woven seal masih utuh.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       CLIENT SERVICES & ATELIER DOSSIER MODAL (Footer Links)
+  ========================================================================== -->
+  <div
+    class="modal fade apollo-modal"
+    id="servicesModal"
+    tabindex="-1"
+    aria-labelledby="servicesModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content apollo-modal-content">
+        <div class="modal-header px-4 px-md-5 py-4 border-bottom-light">
+          <div>
+            <p class="section-eyebrow mb-1">CLIENT SERVICES</p>
+            <h2 id="servicesModalLabel" class="font-display fs-5 tracking-widest text-uppercase mb-0">
+              ATELIER DOSSIER
+            </h2>
+          </div>
+          <button type="button" class="apollo-close-btn" data-bs-dismiss="modal" aria-label="Close atelier dossier">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+              <line x1="1" y1="1" x2="17" y2="17" />
+              <line x1="17" y1="1" x2="1" y2="17" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body p-4 p-md-5">
+          <div class="accordion apollo-accordion" id="servicesAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#service-care" aria-expanded="true" aria-controls="service-care">
+                  Care Instructions
+                </button>
+              </h3>
+              <div id="service-care" class="accordion-collapse collapse show" data-bs-parent="#servicesAccordion">
+                <div class="accordion-body">
+                  Balik pakaian sebelum mencuci menggunakan air dingin (maks. 30°C) dengan detergen lembut tanpa pemutih. Keringkan dengan cara diangin-anginkan di tempat teduh untuk menjaga kepekatan warna dan keutuhan grafis patung klasik Apollo.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#service-shipping" aria-expanded="false" aria-controls="service-shipping">
+                  Shipping &amp; Returns
+                </button>
+              </h3>
+              <div id="service-shipping" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                <div class="accordion-body">
+                  Pengiriman gratis ke seluruh Indonesia menggunakan kemasan arsip APOLLO dengan estimasi 1–3 hari kerja (Jabodetabek) dan 2–5 hari kerja (luar Jabodetabek). Penukaran ukuran berlaku hingga 7 hari sejak barang diterima dalam kondisi asli.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#service-authenticity" aria-expanded="false" aria-controls="service-authenticity">
+                  Authenticity &amp; Woven Seal
+                </button>
+              </h3>
+              <div id="service-authenticity" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                <div class="accordion-body">
+                  Setiap edisi resmi APOLLO CLOTHING CO. dilengkapi label leher cetak presisi di bagian dalam, woven side tag hitam matte berbordir bintang 8 sudut di sisi keliman, serta kartu sertifikat koleksi bernomor seri.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#service-contact" aria-expanded="false" aria-controls="service-contact">
+                  Contact Atelier
+                </button>
+              </h3>
+              <div id="service-contact" class="accordion-collapse collapse" data-bs-parent="#servicesAccordion">
+                <div class="accordion-body">
+                  <strong>Private Concierge:</strong> concierge@apolloclothing.co<br>
+                  <strong>Atelier Studio:</strong> Kemang Raya, Jakarta Selatan — Senin hingga Sabtu, 10.00–19.00 WIB (dengan janji temu).
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MINIMALIST LUXURY TOAST NOTIFICATION (Bootstrap 5.3 Toast)
+  ========================================================================== -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3 p-md-4">
+    <div id="apolloToast" class="toast apollo-toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex align-items-center justify-content-between gap-3 px-4 py-3">
+        <div class="d-flex align-items-center gap-3">
+          <svg class="apollo-star text-gold flex-shrink-0" viewBox="0 0 32 32" width="14" height="14" aria-hidden="true">
+            <path d="M16 0.5L17.35 13.3L23.8 8.2L18.7 14.65L29.5 16L18.7 17.35L23.8 23.8L17.35 18.7L16 31.5L14.65 18.7L8.2 23.8L13.3 17.35L2.5 16L13.3 14.65L8.2 8.2L14.65 13.3Z" fill="currentColor" />
+          </svg>
+          <div>
+            <p id="toastMessage" class="mb-0 toast-copy">Added to your shopping bag.</p>
+          </div>
+        </div>
+        <button type="button" id="toastViewBagBtn" class="toast-action-btn flex-shrink-0">
+          VIEW BAG
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3.3 JS Bundle (Includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Custom APOLLO E-Commerce Logic -->
+  <script src="js/script.js"></script>
+</body>
+</html>
